@@ -27,11 +27,6 @@ Currently, I am Enrolled in 3 year Diploma Course in Aptech Gulshan 2. Currently
 
 <br clear="both">
 
-<div align="center" style="display: flex; justify-content: center; align-items: center;">
-  <img height="250" src="images/i2.jpg" alt="Dua Image 1" style="margin: 0 20px;" />
-  <img height="250" src="images/i1.jpg" alt="Dua Image 2" style="margin: 0 20px;" />
-  <img height="250" src="images/i3.jpg" alt="Dua Image 3" style="margin: 0 20px;" />
-</div>
 
 <br clear="both">
 <h2 align="center">📖  الرقية الشرعية | الشيخ مشاري راشد العفاسي || Mishary Alafasy Ruqiah </h2>
@@ -58,25 +53,11 @@ https://github.com/user-attachments/assets/555dfac1-c02d-45bd-846f-c50b10a413e5
 <br clear="both">
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" width="42" alt="flutter logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" width="42" alt="dart logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" width="42" alt="android logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" height="30" width="42" alt="apple logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" width="42" alt="java logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" width="42" alt="django logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="30" width="42" alt="flask logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/thealgorithms/thealgorithms-original.svg" height="30" width="42" alt="thealgorithms logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="30" width="42" alt="r logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" width="42" alt="csharp logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="30" width="42" alt="dot-net logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" width="42" alt="dotnetcore logo"  />
+<div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" width="42" alt="php logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" height="30" width="42" alt="laravel logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" width="42" alt="c logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" width="42" alt="c logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" width="42" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="30" width="42" alt="mysql logo"  />
+
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" width="42" alt="microsoftsqlserver logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="30" width="42" alt="sqlalchemy logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" width="42" alt="firebase logo"  />
@@ -88,7 +69,6 @@ https://github.com/user-attachments/assets/555dfac1-c02d-45bd-846f-c50b10a413e5
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" width="42" alt="jquery logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" width="42" alt="bootstrap logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="30" width="42" alt="photoshop logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" height="30" width="42" alt="illustrator logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" width="42" alt="canva logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" width="42" alt="figma logo"  />
@@ -98,31 +78,11 @@ https://github.com/user-attachments/assets/555dfac1-c02d-45bd-846f-c50b10a413e5
 
 
 <br clear="both">
-<h2 align="center">📱 Islamic Insights Hub</h2>
+
 <br clear="both">
 
 <div align="left">
-  
-### Project Overview
-**Duration:** Nov 2023 - Dec 2023  
-**Affiliation:** Sheikh Zayed Islamic Center, University of Karachi
-
-**Features:**
-- 📖 Read the entire Quran
-- 🔍 Search Quranic Verses by user-friendly Urdu keyboard 
-- 📖 Explore 9 Authentic Hadith Collections
-- 🔍 Search Hadith by Number, Arabic, Urdu, English
-
-
-**Tech:** Flutter, API-based architecture
-
-**Source Code** <a href="https://github.com/SyedMuhammadArsalanShah/Islamic-Insights-Hub-Application/" target="_blank">Islamic-Insights-Hub-Application</a>
-
-**Contact:** [Islamic Insights Hub](mailto:smarsalanshah125@gmail.com)
-
-**Video Presentation:** [Watch Video Presentation](https://youtu.be/SVu7d4OCWQM?si=BVLTXRhTuVFdF6EA)
-</div>
-<div align="center">
+  <div align="center">
 
 
 https://github.com/user-attachments/assets/be1dbcec-12b5-4f4c-90b6-4d9428d01cce
@@ -139,8 +99,7 @@ https://github.com/user-attachments/assets/be1dbcec-12b5-4f4c-90b6-4d9428d01cce
 <br clear="both">
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/syedmuhammadarsalanshah/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=flat" height="30" alt="linkedin logo"  />
+  
   </a>
 <!--   <a href="https://wa.me/923032006225" target="_blank"> -->
 <a href="https://whatsapp.com/channel/0029VaCr8pqDZ4LZ1Fo46N1d" target="_blank">
